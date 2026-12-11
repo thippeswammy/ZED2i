@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "repo": "ZED2i",
+  "updatedAt": "2026-12-11T18:18:11Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "zed2i_stereo_capture.mp4",
+      "poster": "zed2i_stereo_capture.poster.webp",
+      "title": "Synchronized ZED 2i Left & Right Stereo Capture",
+      "width": 1280,
+      "height": 360,
+      "duration": 12.43,
+      "hasAudio": false
+    }
+  ]
+}
