@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "repo": "ZED2i",
-  "updatedAt": "2026-12-11T18:18:11Z",
+  "updatedAt": "2026-12-12T17:50:35Z",
   "items": [
     {
       "type": "video",
@@ -12,6 +12,31 @@
       "height": 360,
       "duration": 12.43,
       "hasAudio": false
+    },
+    {
+      "type": "image",
+      "src": "zed2i_person_mask_depth.webp",
+      "title": "ZED 2i Mask R-CNN & Stereo Disparity \u2014 Person Depth (54.8 cm with Scale)",
+      "width": 1303,
+      "height": 898,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "zed2i_phone_distance_validation.webp",
+      "title": "ZED 2i Stereo Depth \u2014 Cell Phone Scale Validation (16.7 cm & 28.2 cm)",
+      "width": 1303,
+      "height": 898,
+      "fit": "contain"
+    },
+    {
+      "type": "image",
+      "src": "zed2i_stereo_calibration_30_50cm.webp",
+      "title": "ZED 2i Multi-Object Stereo Calibration & Triangulation (30 cm & 50 cm)",
+      "width": 1234,
+      "height": 898,
+      "fit": "contain"
     }
-  ]
+  ],
+  "owner": "thippeswammy"
 }
